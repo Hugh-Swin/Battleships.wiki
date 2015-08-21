@@ -33,4 +33,4 @@ The in-game menu can be navigated using the mouse. It has an option to forfeit t
   
 When the game is over the player is taken to the win/loss screen which they can acknowledge with any key. This will take them to the high scores where the user can input their name (if relevant) or return to the menu by pressing a button at the bottom of the screen.   
   
-When the game is over the player is taken to the win/loss screen which they can acknowledge with any key. This will take them to the high scores where the user can input their name (if relevant) or return to the menu by pressing a button at the bottom of the screen. 
+The final option on the main menu is the quit option which will close the program.
