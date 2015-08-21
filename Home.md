@@ -1,6 +1,10 @@
 #Battleships
 
-##Team details
+##Navigation
+* [[Team Details|Team Details]]
+* [[Overview of the Gameplay|Overview of the Gameplay]]
+
+##Team Details
 
 Members: 
 * Hugh Rutland - 9989951
