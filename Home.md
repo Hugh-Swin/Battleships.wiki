@@ -1,9 +1,5 @@
 #Battleships
 
-##Navigation
-* [[Team Details|Team Details]]
-* [[Overview of the Gameplay|Overview of the Gameplay]]
-
 ##Team Details
 
 Members: 
