@@ -13,6 +13,12 @@ Seek out your enemy's battleships and sink their fleet in the console game based
 Created in a style reminiscent of the childhood favourite, filled with chunky plastic boards and bright colours.
 Includes sounds like explosions and splashes to add a more real life feel to the game.
 
+##Game flow 
+
+This diagram shows a basic outline of how the player will navigate the game.
+
+[[images/flowDiagram.png]]
+
 ##User Interface Details
 
 The start screen will display the name of the game (Battleships) in a similar style to the logo for the original game (but obviously not infringing on copyright).   
@@ -34,3 +40,4 @@ The in-game menu can be navigated using the mouse. It has an option to forfeit t
 When the game is over the player is taken to the win/loss screen which they can acknowledge with any key. This will take them to the high scores where the user can input their name (if relevant) or return to the menu by pressing a button at the bottom of the screen.   
   
 The final option on the main menu is the quit option which will close the program.
+
